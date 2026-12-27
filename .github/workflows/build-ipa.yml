@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   build-ipa:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     env:
       PROJECT_NAME: ThreeOneOSFive.xcodeproj
       SCHEME_NAME: "3105"
